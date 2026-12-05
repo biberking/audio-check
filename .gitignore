@@ -1,0 +1,6 @@
+.gemini_key
+.gemini_key.txt
+models/*.onnx
+*.png
+*.json
+__pycache__/

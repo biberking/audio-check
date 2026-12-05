@@ -1,0 +1,5 @@
+numpy
+librosa
+matplotlib
+onnxruntime
+google-genai
